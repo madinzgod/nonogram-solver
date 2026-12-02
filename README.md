@@ -43,7 +43,7 @@ whole 10-instance set is never at risk.
 | i007–i010 | 60×66 – 65×69 | unsolved (budget-capped fallback) |
 
 Practice score: **600,000 / 1,000,000** (6 of 10), vs the house baseline's
-**200,000** (2 of 10). Whole-set wall ~15 s locally, against the 60 s
+**200,000** (2 of 10). Whole-set wall ~17 s locally, against the 60 s
 budget. The four 60–70 grids are the known weakness: propagation and
 probing fix almost nothing on them at the root, and the search space is
 too large for the counted budget — they are answered with their partial
