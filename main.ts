@@ -509,8 +509,8 @@ class PuzzleSolver {
   dfs(grid: Int8Array, seedRows: Int32Array | null, seedCols: Int32Array | null): boolean {
     this.nodes++;
     // Tractable instances solve in a handful of nodes (practice: <= 7);
-    // a search past this is a hopeless instance burning the shared wall. Tractable practice instances need <= 7 nodes once probing has run; 300 is generous headroom.
-    if (this.nodes > 300) throw new BudgetExhausted();
+    // a search past this is a hopeless instance burning the shared wall. Tractable practice instances need <= 7 nodes once probing has run, but harder fresh draws need more; 2000 still bounds hopeless instances, and the work budget binds first.
+    if (this.nodes > 2000) throw new BudgetExhausted();
     const status = this.propagate(grid, seedRows, seedCols);
     if (status === 'dead') return false;
     if (status === 'solved') return true;
